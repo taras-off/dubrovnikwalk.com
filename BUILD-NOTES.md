@@ -1,7 +1,7 @@
 # dubrovnikwalk.com — build notes
 
 - Rebuild: `pip install markdown pillow && python3 build.py` → writes `public/` (Cloudflare output dir = `public`, no build command; see wrangler.jsonc). Bókun channel `f14c4660-6d26-4c93-ba58-3dad46c23e5b` (id 465089, created 18 Dec 2026).
-- Content: `content/<lang>/NN-slug.md` (front matter: slug, seo_title, meta). EN master first; a language is published once `content/<lang>/` exists. Done: EN, RU. To do: ES, FR, DE, IT, PL (the guide exists in all 7; no PT).
+- Content: `content/<lang>/NN-slug.md` (front matter: slug, seo_title, meta). EN master first; a language is published once `content/<lang>/` exists. Done: all 7 (EN, ES, FR, DE, IT, PL, RU; 18 Dec 2026). Conventions: ES tú, FR vous + run fr_nbsp.py, DE Sie, IT tu, PL ty. The guide has no PT.
 - Product: `[text](#audio)` → Bókun experience `846835` (dubrovnikt1, 24 stops, ~2 h audio, start: Brsalje viewpoint by the Pile Gate facing Lovrijenac, end: Porporela breakwater by St John's Fortress). `&lang=` on non-EN pages.
 - Cross-sell: Kotor (kotort1) exists in English only → Kotor block on EN home only. Split guide in preparation — not linked yet.
 - touringbee.com product pages for dubrovnikt1: EN, ES, FR, DE, IT exist; PL and RU pages not found (18 Dec 2026).
