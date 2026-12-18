@@ -10,3 +10,9 @@
 - Images: dubrovnikt1 promo photos (touringbee.com media) and stop photos p1–p24 from the guide's Drive IMG folder (our own product images, captured at ~560 px wide).
 - QA: `python3 tools/qa.py public` before every push.
 - Analytics: GA4 via Cloudflare Zaraz on the zone — no code in the site.
+
+## Deployment (18 Dec 2026)
+- Cloudflare Worker `dubrovnikwalk-com` (static assets from ./public), auto-deploys on push to main.
+- Zone dubrovnikwalk.com on Cloudflare (NS nile/opal.ns.cloudflare.com set at Namecheap). Namecheap parking A/CNAME removed. Custom domains: dubrovnikwalk.com, www.dubrovnikwalk.com; redirect rule www → root (301). AI crawlers allowed.
+- Zaraz: config imported from praguecastlewalk.com (GA4 G-VT08P699TS with hidden IP, TB click events, consent in 8 languages).
+- Search Console: sc-domain:dubrovnikwalk.com verified by DNS TXT; sitemap.xml submitted (18 URLs discovered).
