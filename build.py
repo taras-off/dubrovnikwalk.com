@@ -19,7 +19,7 @@ from PIL import Image
 ROOT = os.path.dirname(os.path.abspath(__file__))
 PUB = os.path.join(ROOT, 'public')
 BASE = 'https://dubrovnikwalk.com'
-CHANNEL = os.environ.get('BOKUN_CHANNEL', '')        # Bókun booking channel "dubrovnikwalk.com" — set once created
+CHANNEL = os.environ.get('BOKUN_CHANNEL', 'f14c4660-6d26-4c93-ba58-3dad46c23e5b')   # Bókun booking channel "dubrovnikwalk.com" (id 465089, created 18 Dec 2026)
 PRODUCT = '846835'                                  # dubrovnikt1 — Dubrovnik Old Town
 SKU = 'dubrovnikt1'
 TODAY = '2026-12-18'
