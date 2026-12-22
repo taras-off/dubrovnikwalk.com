@@ -12,7 +12,7 @@ One TouringBee product is sold on this site through the site's own Bókun channe
   [text](#audio)  -> Dubrovnik Old Town audio walk (dubrovnikt1, Bókun experience 846835)
 Cross-sell: Kotor walking tour (kotort1) — exists in English only, so its card is shown on EN pages only.
 """
-import re, os, json, glob, html, datetime
+import re, os, json, glob, html, datetime, sys
 import markdown
 from PIL import Image
 
@@ -626,3 +626,6 @@ def main():
 
 if __name__ == '__main__':
     main()
+    sys.path.insert(0, os.path.join(ROOT, 'tools'))
+    import bokun_links                 # links to our other guides open the Bókun window (22 Dec 2026)
+    bokun_links.run(PUB)
